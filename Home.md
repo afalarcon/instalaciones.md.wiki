@@ -5,5 +5,9 @@
 ## Angular de cero a experto
 
 ***
-
+Guia de atajos - Angular
 [angular-cheat-sheet.pdf](https://github.com/afalarcon/instalaciones.md/files/14817935/angular-cheat-sheet.pdf)
+En la hoja no esta incluido "standalone" si al crear el proyecto no se define en false no se trabajara con modulos como se trabaja en versiones anteriores.
+Quedaria de la siguiente forma: comando: ng new mi-primera-app --standalone false
+
+1. https://nodejs.org/es/
