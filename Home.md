@@ -10,4 +10,11 @@ Guia de atajos - Angular
 En la hoja no esta incluido "standalone" si al crear el proyecto no se define en false no se trabajara con modulos como se trabaja en versiones anteriores.
 Quedaria de la siguiente forma: comando: ng new mi-primera-app --standalone false
 
-1. https://nodejs.org/es/
+1. [Node Js](https://nodejs.org/es/)
+2. [VSCode - Visual Studio Code](https://code.visualstudio.com/)
+3. [Google Chrome](https://www.google.com.mx/intl/es-419/chrome/?brand=CHBD&gclid=Cj0KCQiAtrnuBRDXARIsABiN-7AAMm13Ae3KDIib46Laxfe6tzD_w4yvDdpq5XsPw1eNlOkZ_0-3x3IaAvLEEALw_wcB&gclsrc=aw.ds)
+4. [Postman](https://www.postman.com/downloads/)
+5. [Git](https://git-scm.com/)
+
+> git config --global user.name "Tu nombre"
+> git config --global user.email "Tu correo"
