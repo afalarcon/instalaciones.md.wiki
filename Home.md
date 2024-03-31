@@ -16,5 +16,5 @@ Quedaria de la siguiente forma: comando: ng new mi-primera-app --standalone fals
 4. [Postman](https://www.postman.com/downloads/)
 5. [Git](https://git-scm.com/)
 
-> git config --global user.name "Tu nombre"
+> git config --global user.name "Tu nombre" <br>
 > git config --global user.email "Tu correo"
