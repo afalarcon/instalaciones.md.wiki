@@ -15,6 +15,22 @@ Quedaria de la siguiente forma: comando: ng new mi-primera-app --standalone fals
 3. [Google Chrome](https://www.google.com.mx/intl/es-419/chrome/?brand=CHBD&gclid=Cj0KCQiAtrnuBRDXARIsABiN-7AAMm13Ae3KDIib46Laxfe6tzD_w4yvDdpq5XsPw1eNlOkZ_0-3x3IaAvLEEALw_wcB&gclsrc=aw.ds)
 4. [Postman](https://www.postman.com/downloads/)
 5. [Git](https://git-scm.com/)
+<pre>
+<code>
+git config --global user.name "Tu nombre" <br>
+git config --global user.email "Tu correo"
+</code></pre>
 
-> git config --global user.name "Tu nombre" <br>
-> git config --global user.email "Tu correo"
+6. [Docker Desktop](https://www.docker.com/get-started)
+7. Table Plus: (opcional)
+[Windows/Mac OSX](https://tableplus.com/)
+[Linux](https://tableplus.com/linux)
+8. [Mongo Compass](https://www.mongodb.com/try/download/compass)
+
+## Angular Cli
+Documentación [Oficial Angular CLI](https://angular.io/cli)
+<br>Ejecutar el siguiente comando como **Administrador**<br>
+<pre>
+<code>
+npm install -g @angular/cli</code>
+</pre>
