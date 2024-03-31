@@ -6,6 +6,4 @@
 
 ***
 
-
-
-
+[angular-cheat-sheet.pdf](https://github.com/afalarcon/instalaciones.md/files/14817935/angular-cheat-sheet.pdf)
