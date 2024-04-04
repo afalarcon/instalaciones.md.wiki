@@ -34,7 +34,7 @@ Documentación [Oficial Angular CLI](https://angular.io/cli)
 <code>
 npm install -g @angular/cli</code>
 </pre>
-<br>
+
 ## Extensiones VSCode
-***
- 
+<br>
+ [Angular Language Service](https://marketplace.visualstudio.com/items?itemName=Angular.ng-template)
