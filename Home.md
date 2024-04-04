@@ -34,3 +34,7 @@ Documentación [Oficial Angular CLI](https://angular.io/cli)
 <code>
 npm install -g @angular/cli</code>
 </pre>
+<br>
+## Extensiones VSCode
+***
+ 
