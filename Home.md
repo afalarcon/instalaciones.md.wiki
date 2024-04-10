@@ -64,3 +64,4 @@ npm install -g @angular/cli</code>
 ## Paginas de Apoyo 
 * [Angular Cli](https://angular.io/cli)
 * [Documentación Angular](https://angular.dev/)
+* [Información importante: Splice y mucho mas Array y descomponerlos](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/splice#remove_0_zero_elements_before_index_2_and_insert_drum)
