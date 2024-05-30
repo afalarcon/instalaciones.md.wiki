@@ -22,3 +22,9 @@
 PrimeNG es un paquete de componentes estilizados que contienen funcionalidades basadas en Angular para crear aplicaciones elegantes, hermosas y funcionales rápidamente.
 
 Recueren que PrimeNG no es el único, hay muchos pero la mayoria funcionan de formas similares, importando módulos, por eso mi objetivo de entrenarlos bastante bien con el manejo de módulos en todo momento para que nos familiaricemos con esta métodologia.
+
+## Paginas PrimeNG
+
+[PrimeNG](https://primeng.org/)
+
+
