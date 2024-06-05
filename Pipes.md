@@ -27,4 +27,7 @@ Recueren que PrimeNG no es el único, hay muchos pero la mayoria funcionan de fo
 
 [PrimeNG](https://primeng.org/)
 
+- Instalación de PrimeFlex, libreria de clases
+clases helper no estan instaladas 
+
 
