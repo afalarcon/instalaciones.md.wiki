@@ -55,4 +55,6 @@ Nota: LOCALE_ID se importa en angularCore "import { LOCALE_ID, NgModule } from '
 Sección 12 del curso
 
 
+## Comando para crear archivo pipes con CLI
 
+- ng g pipe ruta --flat --skip-tests
