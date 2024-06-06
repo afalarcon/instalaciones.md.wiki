@@ -30,4 +30,25 @@ Recueren que PrimeNG no es el único, hay muchos pero la mayoria funcionan de fo
 - Instalación de PrimeFlex, libreria de clases
 clases helper no estan instaladas 
 
+### Implementar Idiomas 
+debemos indicarle a Angular que idiomas vamos a implementar
+
+configuración del local en app.module.ts
+
+import "nombre" from '@angular/common/locales/(incluir el lenguaje)';
+
+funcion registerLocaleData
+
+import { registerLocaleData } from '@angular/common';
+
+si queremos cambiar el lenguaje de manera global, lo realizamos en el app.module.ts en la seccion de provaiders e inyectamos mediante este codigo 
+
+providers: [
+{
+provide: LOCALE_ID, useValue: 'el lenguaje que requiera'
+}
+]
+Nota: LOCALE_ID se importa en angularCore "import { LOCALE_ID, NgModule } from '@angular/core';"
+
+
 
