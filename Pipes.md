@@ -51,4 +51,8 @@ provide: LOCALE_ID, useValue: 'el lenguaje que requiera'
 Nota: LOCALE_ID se importa en angularCore "import { LOCALE_ID, NgModule } from '@angular/core';"
 
 
+## Custom Pipes
+Sección 12 del curso
+
+
 
