@@ -52,3 +52,4 @@ export class MaterialModule { }
 </code>
 </pre>
 - Iconos de Matrial [icon](https://fonts.google.com/icons?hl=es-419)
+- Temas de Material [temas](https://v6.material.angular.io/guide/theming)
