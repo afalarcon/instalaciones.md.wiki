@@ -8,7 +8,8 @@
  - Angular PrimeFlex [Libreria](https://primeflex.org/installation)
 
 
-###Componnetes de Material module a incorporar de acuerdo a las necesidades
+### Componnetes de Material module a incorporar de acuerdo a las necesidades
+<pre>
 
 import { NgModule } from '@angular/core';
 
@@ -48,3 +49,4 @@ import { MatToolbarModule } from '@angular/material/toolbar';
   ]
 })
 export class MaterialModule { }
+<pre>
