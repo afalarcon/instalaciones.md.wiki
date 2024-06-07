@@ -50,4 +50,4 @@ import { MatToolbarModule } from '@angular/material/toolbar';
 })
 export class MaterialModule { }
 </code>
-<pre>
+</pre>
