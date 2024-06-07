@@ -18,3 +18,8 @@ npm i
 
 ### Comandos de creación 
 - ng g m ubicacion y nombre -> nos sirve para la creación de un modulo
+
+
+## Variables de entorno environments
+configurar en Angular para que se mantenga constante en toda la aplicación
+ Comando 
