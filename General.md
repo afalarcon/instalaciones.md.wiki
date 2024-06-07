@@ -15,3 +15,6 @@ type Region = 'Africa'|'Americas'|'Asia'|'Europe'|'Oceania';
 ## Reconstruir node_modules -> comando
 
 npm i
+
+### Comandos de creación 
+- ng g m ubicacion y nombre -> nos sirve para la creación de un modulo
