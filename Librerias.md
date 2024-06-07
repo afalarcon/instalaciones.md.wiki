@@ -53,3 +53,7 @@ export class MaterialModule { }
 </pre>
 - Iconos de Matrial [icon](https://fonts.google.com/icons?hl=es-419)
 - Temas de Material [temas](https://v6.material.angular.io/guide/theming)
+
+## Jason Server
+
+- [Libreria](https://www.npmjs.com/package/json-server)
