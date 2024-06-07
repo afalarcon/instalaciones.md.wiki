@@ -10,7 +10,7 @@
 
 ### Componnetes de Material module a incorporar de acuerdo a las necesidades
 <pre>
-
+<code>
 import { NgModule } from '@angular/core';
 
 import { MatAutocompleteModule } from '@angular/material/autocomplete';
@@ -49,4 +49,5 @@ import { MatToolbarModule } from '@angular/material/toolbar';
   ]
 })
 export class MaterialModule { }
+</code>
 <pre>
