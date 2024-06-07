@@ -57,3 +57,5 @@ export class MaterialModule { }
 ## Jason Server
 
 - [Libreria](https://www.npmjs.com/package/json-server)
+
+Instalar en modo desarrollo no en el equipo solo para pruebas comando - npm install --save-dev json-server
