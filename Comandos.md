@@ -3,7 +3,7 @@
 
 -ng g c ruta y nombre --inline-style --skip-tests 
 Ejemplo => 
-<code>
+<pre><code>
 ng g c auth/pages/loginPage --inline-style --skip-tests
-</code>
+</code></pre>
 
