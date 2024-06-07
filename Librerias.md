@@ -51,3 +51,4 @@ import { MatToolbarModule } from '@angular/material/toolbar';
 export class MaterialModule { }
 </code>
 </pre>
+- Iconos de Matrial [icon](https://fonts.google.com/icons?hl=es-419)
