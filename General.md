@@ -23,3 +23,7 @@ npm i
 ## Variables de entorno environments
 configurar en Angular para que se mantenga constante en toda la aplicación
  Comando 
+
+### Notas
+
+- Token se deberian grabar en cookies que pasen solo por https - temas de seguridad
