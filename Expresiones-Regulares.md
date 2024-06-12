@@ -1,4 +1,4 @@
-## Expresion regular para validar correos 
+## Expresion regular para validar correos y nombres
 
 <pre><code>
 export const firstNameAndLastnamePattern: string = '([a-zA-Z]+) ([a-zA-Z]+)';
