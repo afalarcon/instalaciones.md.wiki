@@ -1,5 +1,13 @@
-## Comandos con CLI
+## Comandos CMD
 
+- Creación de un proyecto nuevo sin standalone, esto para que nos cree los routing directamente y el archivo module
+
+  - ng new nombreProyecto --standalone=false
+
+
+
+
+## Comandos con CLI
 
 -ng g c ruta y nombre --inline-style --skip-tests 
 Ejemplo => 
