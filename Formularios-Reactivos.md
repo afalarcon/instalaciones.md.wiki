@@ -14,3 +14,19 @@ Angular cuenta con varias maneras de manejar formularios.
 ## Documentación
 
 [Documentación](https://v16.angular.io/guide/reactive-forms)
+
+
+##validaciones de formularios
+
+se reduce a:
+- Funciones
+- Clases
+- RegExp
+
+Objetivo es devolver un mensaje del porque está fallando, true o falso o ya de acuerdo a la necesidad.
+
+Validaciones personalizadas
+
+- Validación a nivel de formulario y a nivel de control
+
+
