@@ -19,3 +19,10 @@ ng g c auth/pages/loginPage --inline-style --skip-tests
 <pre><code>
 ng g p heroes/pipes/heroImage --flat --skip-tests
 </code></pre>
+
+
+### Mediante CLI creamos la ruta y el módulo + archivo de rutas en una carpeta para segregar la información 
+
+<pre><code>
+  ng g m auth --routing
+</code></pre>
