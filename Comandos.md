@@ -26,3 +26,9 @@ ng g p heroes/pipes/heroImage --flat --skip-tests
 <pre><code>
   ng g m auth --routing
 </code></pre>
+
+
+### Crear un componente sin los archivos que estan en --
+<pre><code>
+ng g c auth/pages/registerPages --inline-style --skip-selector --slip-tests
+</code></pre>
