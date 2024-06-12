@@ -29,4 +29,14 @@ Validaciones personalizadas
 
 - Validación a nivel de formulario y a nivel de control
 
+### en la sección veremos:
+
+1. Validaciones manuales
+2. Validaciones asíncronas
+3. Validar contra expresiones regulares
+4. Separar la lógica de validaciones
+5. Estado del formulario
+6. Mensajes de error personalizados 
+
+
 
