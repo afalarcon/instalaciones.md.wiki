@@ -1,7 +1,7 @@
 ### Organizando rutas 
  pasos para implementarlo padre - hijos 
 
-se configura e importa en el routing principal 
+se configura llamando la función para importar en el routing principal 
 
 <pre>
 <code>
