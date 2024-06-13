@@ -2,7 +2,14 @@
 
 - Creación de un proyecto nuevo sin standalone, esto para que nos cree los routing directamente y el archivo module
 
+<pre><code>
   - ng new nombreProyecto --standalone=false
+
+</code></pre>
+o de esta manera 
+<pre><code>
+ - ng new nombreProyecto --no-standalone
+</code></pre>
 
 
 
