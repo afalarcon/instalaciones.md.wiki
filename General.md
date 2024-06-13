@@ -27,3 +27,11 @@ configurar en Angular para que se mantenga constante en toda la aplicación
 ### Notas
 
 - Token se deberian grabar en cookies que pasen solo por https - temas de seguridad
+
+### Selectores anidados sección desde el video 260 curso
+1. Selectores anidados
+2. Llenar selectores desde peticiones HTTP
+3. Encadenamiento de operadores RXJS
+4. Explicar el por qué la gente dice que TypeScript no es del todo "Type Safe"
+
+
