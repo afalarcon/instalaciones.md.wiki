@@ -8,6 +8,7 @@ se configura e importa en el routing principal
 const routes: Routes = [
   {
     path: 'selector',
+//lazyload
      loadChildren: ()=> import('./countries/countries.module').then( m=> m.CountriesModule),
   },
   {
