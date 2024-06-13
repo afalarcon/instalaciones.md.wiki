@@ -39,4 +39,8 @@ Validaciones personalizadas
 6. Mensajes de error personalizados 
 
 
+**Nota:** Si no carga los formularios reactivos de forma nativa importamos la siguiente linea
 
+<pre><code>
+import { ReactiveFormsModule } from '@angular/forms';
+</code></pre>
