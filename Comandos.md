@@ -39,3 +39,6 @@ ng g p heroes/pipes/heroImage --flat --skip-tests
 <pre><code>
 ng g c auth/pages/registerPages --inline-style --skip-selector --skip-tests
 </code></pre>
+
+##Custom Label -> Directivas
+
