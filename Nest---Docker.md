@@ -17,5 +17,11 @@ services:
 si se llega a tener este mensahe de empty compose file -> es porque no esta con las tabulaciones correctas y docker no encuentra información 
 comando para correrlo desde visual code => docker compose up -d
 
+Backend
+
+para correr el backend comando -> npm run start:dev
+
+
+
 
 
